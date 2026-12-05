@@ -104,3 +104,16 @@ jar {
 		rename { "README_${project.base.archivesName.get()}.md" }
 	}
 }
+
+// src/gametest: server gametests, run headless by ./gradlew runGameTest (or verify). The mod is
+// server-only, so a client never loads it. The suite's shared setup reads the test manifest and sets
+// up the server run from it.
+apply from: file("../pandorical/gametest.gradle")
+
+// After the line above, which is what makes the gametest source set these configurations belong to.
+// The tests run with Geyser's API on the classpath and no Geyser behind it: the server a Geyser that
+// did not start leaves, and the one a test can make without a Bedrock listener on a port and a
+// download of Geyser's mappings. See src/gametest/resources/fabric.mod.json for the rest of it.
+dependencies {
+	gametestImplementation "org.geysermc.geyser:api:${project.geyser_api_version}"
+}

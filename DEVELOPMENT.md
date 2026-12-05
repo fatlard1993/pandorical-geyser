@@ -6,6 +6,8 @@ For what the mod is and how it plays, see [README.md](README.md).
 
 Pandorical builds as part of this one, from `../pandorical` beside it (see `settings.gradle`). `./gradlew runServer` starts a dev server; put Geyser-Fabric and Floodgate in `run/mods` first.
 
+`./gradlew verify` builds and runs the gametests on a headless server (`./gradlew runGameTest` runs them alone; `-Ptest.level=full` is the thorough run). They run with Geyser's API and no Geyser, as a server whose Geyser didn't start: the mod loads, its registry sync hack binds, a Bedrock check that fails takes the player as Java, and the vanilla models and Bedrock texture names are in the jar. What needs Geyser running and a Bedrock client isn't covered.
+
 ## Checking how blocks come out
 
 `tools/bedrock-check` draws every block this mod converts beside the Java model it came from, in [Blockbench](https://www.blockbench.net)'s web build, and reports any that differ. Blockbench draws Bedrock geometry the way Bedrock does, so this checks the conversion without a Bedrock client.

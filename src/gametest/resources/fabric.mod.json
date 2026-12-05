@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "pandorical-geyser-gametest",
+	"version": "2.12.0",
+	"name": "Pandorical Geyser game tests",
+	"description": "Loads the mod on a headless server with Geyser's API and no Geyser, as a Geyser that did not start leaves it. Stands in for geyser-fabric, which the mod requires, so its version is the Geyser build the mod asks for and not a version of its own.",
+	"license": "MIT",
+	"environment": "*",
+	"provides": [
+		"geyser-fabric"
+	],
+	"entrypoints": {
+		"fabric-gametest": [
+			"justfatlard.pandorical_geyser.GeyserTests"
+		]
+	},
+	"depends": {
+		"pandorical-geyser": "*",
+		"fabric-gametest-api-v1": "*"
+	}
+}
