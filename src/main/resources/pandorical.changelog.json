@@ -4,6 +4,10 @@
     "Server only. Bedrock players install nothing: their game is sent a resource pack when they join."
   ],
   "versions": {
+    "0.1.4": [
+      "A mod menu icon: pandorical's screen on a phone, over a block of bedrock.",
+      "Describes itself in one short line of what it adds, Geyser named."
+    ],
     "0.1.3": [
       "Describes itself in one short line of what it adds."
     ],
