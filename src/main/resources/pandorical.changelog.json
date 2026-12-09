@@ -4,6 +4,9 @@
     "Server only. Bedrock players install nothing: their game is sent a resource pack when they join."
   ],
   "versions": {
+    "0.1.5": [
+      "Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
+    ],
     "0.1.4": [
       "A mod menu icon: pandorical's screen on a phone, over a block of bedrock.",
       "Describes itself in one short line of what it adds, Geyser named."
