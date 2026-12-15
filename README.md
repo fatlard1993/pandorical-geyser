@@ -1,6 +1,6 @@
 # Pandorical Geyser
 
-Lets Bedrock players - phone, tablet, Windows and console - join a server running [Pandorical](https://github.com/fatlard1993/pandorical) through [Geyser](https://geysermc.org), and play it with the server's modded blocks and items instead of an inventory that won't load and blocks they walk into without seeing.
+Lets Bedrock players (phone, tablet, Windows and console) join a server running [Pandorical](https://github.com/fatlard1993/pandorical) through [Geyser](https://geysermc.org), and play it with the server's modded blocks and items instead of an inventory that won't load and blocks they walk into without seeing.
 
 ## What Bedrock players get
 
