@@ -33,6 +33,7 @@
     "floodgate": "*"
   },
   "custom": {
+    "suite": { "packs": [] },
     "modmenu": {
       "links": {
         "modmenu.donate": "https://github.com/sponsors/fatlard1993"
