@@ -2,8 +2,6 @@
 
 Lets Bedrock players - phone, tablet, Windows and console - join a server running [Pandorical](https://github.com/fatlard1993/pandorical) through [Geyser](https://geysermc.org), and play it with the server's modded blocks and items instead of an inventory that won't load and blocks they walk into without seeing.
 
-Server only. Bedrock players install nothing: their game is sent a resource pack when they join.
-
 ## What Bedrock players get
 
 - **In at all.** Fabric turns away any game without Fabric on a server with modded content. This mod lets Bedrock players past that check, and only them (see [The one hack](#the-one-hack)).
@@ -18,14 +16,18 @@ Server only. Bedrock players install nothing: their game is sent a resource pack
 - Anything a mod draws with Pandorical's own screens or HUD beyond the menus above: those need Pandorical on the game.
 - Models that aren't made of boxes, such as entity-drawn chests, show as the shape of their outline.
 
-## Requirements
+## For server owners
+
+Server only. Bedrock players install nothing: their game is sent a resource pack when they join.
+
+### Requirements
 
 - Minecraft, Fabric Loader, Fabric API
 - [Pandorical](https://github.com/fatlard1993/pandorical) 15.22.0 or later
 - [Geyser-Fabric](https://geysermc.org/download) 2.12, build 1265 or later. Earlier builds lose modded blocks on Bedrock when they're placed or changed: they show as air until the chunk is sent again.
 - [Floodgate](https://geysermc.org/download?project=floodgate) for Fabric, recommended: it is what lets Bedrock players in without a Java account, and the earliest a player can be told apart. Without it this mod asks Geyser alone, which also works.
 
-## Setting up
+### Setting up
 
 1. Put Pandorical, this mod, Geyser-Fabric and Floodgate in the server's `mods` folder.
 2. In Geyser's `config.yml`, set `enable-custom-content: true`. Without it Geyser takes no modded blocks or items, and Bedrock inventories with a modded item in them arrive empty.
@@ -33,23 +35,22 @@ Server only. Bedrock players install nothing: their game is sent a resource pack
 
 The resource pack is rebuilt on every start, into `pandorical-geyser/bedrock-content.mcpack` in the server folder. It only changes when the mods do, so Bedrock players download it again only then.
 
-## The one hack
+### The one hack
 
 Fabric API checks every joining game for its own registry sync and has no way to excuse one. This mod skips that check for a player Floodgate or Geyser says is on Bedrock, and for no one else: a Java game without Fabric is still turned away, as before. It reaches into Fabric API's internals to do it, which Fabric doesn't promise to keep still, so a Fabric API update can break it. If it does, the server refuses to start rather than quietly turning Bedrock players away.
 
-## Licences
+### Development
 
-This mod is MIT. Its jar carries two things that aren't:
+Building, the dev server and checking how blocks come out on Bedrock are in [DEVELOPMENT.md](DEVELOPMENT.md).
+
+### License
+
+MIT, see [LICENSE](LICENSE).
+
+The jar carries two things that aren't MIT:
 
 - The table of Java to Bedrock texture names, from GeyserMC's [PackConverter](https://github.com/GeyserMC/PackConverter) (MIT, GeyserMC).
 - Minecraft's own block models, taken from the game jar when the mod is built, because a server doesn't have them and the blocks are drawn from them. They are Mojang's, under Mojang's terms. This repository doesn't contain them.
 
 The details are in `NOTICE`, inside the jar.
 
-## Development
-
-Building, the dev server and checking how blocks come out on Bedrock are in [DEVELOPMENT.md](DEVELOPMENT.md).
-
-## License
-
-MIT, see [LICENSE](LICENSE).

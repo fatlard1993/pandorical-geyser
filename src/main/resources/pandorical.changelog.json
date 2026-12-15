@@ -1,8 +1,8 @@
 {
   "overview": [
-    "Lets Bedrock players join a Pandorical server through Geyser, and play it with the server's modded blocks and items.",
-    "Server only. Bedrock players install nothing: their game is sent a resource pack when they join."
+    "Friends on a phone, tablet or console can join this server through Geyser and play it with its modded blocks and items. They install nothing."
   ],
+  "group": "Under the hood",
   "versions": {
     "0.1.5": [
       "Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
