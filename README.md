@@ -1,5 +1,7 @@
 # Pandorical Geyser
 
+<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/pandorical-geyser"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Listed on ender index" height="20"></a>
+
 Lets Bedrock players (phone, tablet, Windows and console) join a server running [Pandorical](https://github.com/fatlard1993/pandorical) through [Geyser](https://geysermc.org), and play it with the server's modded blocks and items instead of an inventory that won't load and blocks they walk into without seeing.
 
 ## What Bedrock players get
