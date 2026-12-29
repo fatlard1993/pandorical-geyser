@@ -10,7 +10,7 @@ Lets Bedrock players (phone, tablet, Windows and console) join a server running 
 - **Modded items**, with their names, stack sizes, durability and enchantability. An item drawn flat on Java shows its own texture; a block item shows its block. An item the mod can't picture shows as paper, still named.
 - **What the items do**: a modded tool digs at its own speeds, food is eaten (or drunk) as on Java, armour goes on its slot, an anvil knows what mends it, and a weapon's tooltip shows its damage.
 - **Modded blocks**, shaped and textured from their Java models: slabs are half height, plants are crosses, and what you can walk on, walk through and aim at matches Java. Grass and leaves take the biome's colour, and glass and ice are see-through.
-- **Pandorical's menus as Bedrock forms**: the mods list, settings, notices, the welcome, what's new and trust, all through `/pandorical actions`, or Geyser's `/geyser quickactions`, which on Fabric without a permissions mod is for ops. That part is Pandorical's own, and works for any player without Pandorical. This mod is what tells Pandorical who is on Bedrock.
+- **Pandorical's menus as Bedrock forms**: the mods list, settings, notices, the welcome, what's new and trust, all through `/pandorical actions`, or Geyser's `/geyser quickactions`, which on Fabric without a permissions mod is for ops. That part is Pandorical's own, and needs nothing on the player's side. This mod is what tells Pandorical who is on Bedrock.
 - **The camera**, where a mod asks for one: a forced first or third person view. Bedrock has no camera distance or zoom, so a mod asking for those is told, in the server log, that it can't have them.
 
 ## What they don't
